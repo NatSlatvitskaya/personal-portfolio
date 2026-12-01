@@ -100,7 +100,7 @@ body.is-archive .fx {
   font-weight: 500 !important;
   letter-spacing: -0.06em !important;
   line-height: 1.1 !important;
-  color: var(--c-green) !important;
+  color: #FFFFFF !important;                 /* белый */
 }
 
 .topbar__sub {
