@@ -2363,3 +2363,54 @@ body.is-about .about {
 html[lang="en"] .pxf .t-ru,
 html:not([lang="en"]) .pxf .t-en { display: none; }
 ml:not([lang="en"]) .pxf .t-en { display: none; }
+
+/* ============================================================
+   МЕТА-ТЕГ НА КАРТОЧКАХ — {категория · год} под названием.
+   Белый, opacity 60%. Главная (.card) + архив (.acard).
+   ============================================================ */
+
+/* обёртка названия: даёт .card третью строку внутри grid-ячейки */
+.card__body {
+  display: block !important;
+  text-align: center !important;
+  min-width: 0 !important;
+  font-size: 22px;                      /* база для меты, совпадает с размером названия */
+}
+
+.card__meta,
+.acard__meta {
+  display: block !important;
+  font-family: var(--font-display) !important;
+  font-weight: 500 !important;
+  font-size: 0.40em !important;          /* пропорционально названию */
+  letter-spacing: -0.01em !important;
+  line-height: 1.15 !important;
+  text-transform: uppercase !important;
+  color: #FFFFFF !important;
+  opacity: 0.6 !important;
+  margin-top: 4px !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+/* архив: карточки крупнее, мета чуть больше */
+.acard__meta {
+  font-size: clamp(10px, 0.95vw, 13px) !important;
+  margin-top: 6px !important;
+}
+
+/* размеры названия по брейкпоинтам — мета масштабируется вместе с ним */
+@media (max-width: 1600px) { .card__body { font-size: 18px; } }
+@media (max-width: 1280px) { .card__body { font-size: 16px; } }
+@media (max-width: 1000px) { .card__body { font-size: 14px; } }
+@media (max-width: 860px)  { .card__body { font-size: 14px; } }
+
+/* на мобильной раскладке карточки снова крупные (≈140px) — мета не должна сжиматься вместе с 14px-названием */
+@media (max-width: 860px)  { .card__meta { font-size: 9px !important; } }
+
+/* узкий десктоп (1001–1280): карточки 95–107px — фиксированные 6px, чтобы строка влезала целиком */
+@media (min-width: 1001px) and (max-width: 1280px) { .card__meta { font-size: 6px !important; } }
+
+@media (max-width: 1000px) { .acard__meta { font-size: 11px !important; } }
+@media (max-width: 860px)  { .acard__meta { font-size: clamp(7px, 2.05vw, 10px) !important; } }
