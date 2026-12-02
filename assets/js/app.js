@@ -53,6 +53,11 @@
   /* ============================================================
      КАРТОЧКИ
      ============================================================ */
+  /* мета-тег под названием: {категория · год} */
+  function metaHTML(p) {
+    return `{${t('cat.' + p.cat)} · ${p.year}}`;
+  }
+
   function cardHTML(p, i) {
     const title = tx(p.title);
     const hasCover = !!p.cover;
@@ -63,7 +68,10 @@
     return `<button class="card" type="button" data-slug="${p.slug}"
               aria-label="${title} — ${t('card.open')}">
       <span class="card__cover">${cover}</span>
-      <span class="card__label">${title}</span>
+      <span class="card__body">
+        <span class="card__label">${title}</span>
+        <span class="card__meta">${metaHTML(p)}</span>
+      </span>
     </button>`;
   }
 
@@ -80,6 +88,7 @@
       <span class="acard__media">${media}</span>
       <span class="acard__body">
         <span class="acard__title">${title}</span>
+        <span class="acard__meta">${metaHTML(p)}</span>
       </span>
     </button>`;
   }
