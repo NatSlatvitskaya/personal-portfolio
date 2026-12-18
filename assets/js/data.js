@@ -63,20 +63,20 @@ const PROJECTS = [
   },
   {
     slug: 'memoria',
-    cat: 'illustration',
+    cat: 'branding',
     year: 2025,
     featured: true,
-    title: { ru: 'MEMORIA', en: 'MEMORIA' },
-    full: { ru: 'MEMORIA — серия обложек', en: 'MEMORIA — Cover Series' },
+    title: { ru: 'MEMORIA BOOK', en: 'MEMORIA BOOK' },
+    full: { ru: 'MEMORIAbook — Visual Identity', en: 'MEMORIAbook — Visual Identity' },
     desc: {
-      ru: 'Серия обложек о памяти как о физическом объекте: книги, архив, пыль. Монохром, тяжёлый свет и ощущение бумаги на экране.',
-      en: 'A cover series about memory as a physical object: books, archive, dust. Monochrome, heavy light, and the feel of paper on a screen.'
+      ru: 'Айдентика для MEMORIAbook — проекта, создающего индивидуальные подарочные книги с историями из жизни вас и ваших близких. Задача — визуальный язык, передающий ценность воспоминаний, теплоту семейных уз и доверие. Результат: логотип, фирменный стиль и брендбук, подчёркивающие уникальность и эмоциональную глубину проекта.',
+      en: 'Identity for MEMORIAbook — a project that creates personalised gift books with stories from the lives of you and your loved ones. The goal: a visual language conveying the value of memories, the warmth of family ties, and trust. The result: a logo, visual identity, and brand book that emphasise the project\'s uniqueness and emotional depth.'
     },
-    external: 'https://www.behance.net/nnzuzu5f5d',
+    external: 'https://dprofile.ru/case/121146/memoriabook-l-visual-identity',
     role: { ru: 'Бренд-дизайнер', en: 'Brand designer' },
-    tools: ['Ai', 'Ps'],
-    cover: 'assets/img/projects/midnight-door/01.webp',
-    images: IMG('midnight-door', 6)
+    tools: ['Ai', 'Ps', 'Figma'],
+    cover: 'assets/img/projects/memoria/cover.webp',
+    images: IMG('memoria', 6)
   },
   {
     slug: 'smarty',
@@ -109,16 +109,21 @@ const PROJECTS = [
     images: IMG('hyperline-fest', 6)
   },
   {
-    slug: 'name-4',
-    cat: 'web',
-    year: 2024,
+    slug: 'smart',
+    cat: 'branding',
+    year: 2025,
     featured: true,
-    title: { ru: 'NAME 4', en: 'NAME 4' },
-    full: { ru: 'NAME 4', en: 'NAME 4' },
-    desc: { ru: 'Проект в работе. Описание появится позже.', en: 'Work in progress. Description coming soon.' },
-    external: 'https://dprofile.ru/nat_slatvitskaya',
-    cover: null,
-    images: []
+    title: { ru: 'SMART', en: 'SMART' },
+    full: { ru: 'Smart — айдентика', en: 'Smart — Visual Identity' },
+    desc: {
+      ru: 'Smart — айдентика группы EdTech-проектов в психологии (институт, коучинг, онлайн-консультации). Проект охватывает три направления: айдентика (логотип, графика, мерч), вэб (корпоративный сайт) и коммуникация (соцсети, лид-магниты).',
+      en: 'Smart — identity for a family of EdTech psychology projects (an institute, coaching, online counselling). The project spans three directions: identity (logo, graphics, merch), web (the corporate website), and communication (social media, lead magnets).'
+    },
+    external: 'https://dprofile.ru/case/137663/smart-l-visual-identity',
+    role: { ru: 'Бренд-дизайнер', en: 'Brand designer' },
+    tools: ['Ai', 'Ps', 'Figma'],
+    cover: 'assets/img/projects/smart/cover.webp',
+    images: IMG('smart', 6)
   },
   {
     slug: 'name-7',
