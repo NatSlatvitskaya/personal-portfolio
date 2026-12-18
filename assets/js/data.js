@@ -21,19 +21,21 @@ const IMG = (slug, n) =>
 const PROJECTS = [
   /* ---------- кольцо на главной (порядок = порядок в кольце) ---------- */
   {
-    slug: 'nocturne',
+    slug: 'astra',
     cat: 'branding',
     year: 2026,
     featured: true,
-    title: { ru: 'NOCTURNE', en: 'NOCTURNE' },
-    full: { ru: 'NOCTURNE — аудиолейбл', en: 'NOCTURNE — Audio Label' },
+    title: { ru: 'АСТРА', en: 'ASTRA' },
+    full: { ru: 'АСТРА — welcome pack', en: 'ASTRA — Welcome Pack' },
     desc: {
-      ru: 'Айдентика для лейбла экспериментальной электроники. Готический леттеринг, неоновая палитра и система обложек, которая держит узнаваемость на любом носителе.',
-      en: 'Identity for an experimental electronic label. Gothic lettering, a neon palette, and a cover system that stays recognisable on every surface.'
+      ru: 'Конкурсный кейс на разработку мерча для новых сотрудников ИТ-компании Астра. Тёмная палитра, хромированные формы и терминальные отсылки — от бейджа SELinux до стикеров «sudo apt install dream» — превращают онбординг в цельный бренд-опыт.',
+      en: 'A competition project: a merch kit for new employees at the ASTRA IT company. A dark palette, chrome forms, and terminal references — from the SELinux badge to the “sudo apt install dream” stickers — turn onboarding into a coherent brand experience.'
     },
-    external: 'https://www.behance.net/nnzuzu5f5d',
-    cover: 'assets/img/projects/nocturne-label/00.webp',
-    images: IMG('nocturne-label', 6)
+    external: 'https://dprofile.ru/case/144124/ne-prosto-merc-welcomepack-astra',
+    role: { ru: 'Бренд-дизайнер', en: 'Brand designer' },
+    tools: ['Ai', 'Ps', 'Figma'],
+    cover: 'assets/img/projects/astra/cover.webp',
+    images: IMG('astra', 6)
   },
   {
     slug: 'name-8',
